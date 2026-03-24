@@ -1,0 +1,9 @@
+<div class="menu">
+    <h1>Requisition of Items</h1>
+    @for (product of employeeService.item(); track product.id) {
+    <p>
+      {{ product.id }} - {{ product.name}} - {{product.type}} - {{product.brand}}
+      <button (click)="employeeService.addToCart(product)">Add to Cart</button>
+    </p>
+  }
+</div>

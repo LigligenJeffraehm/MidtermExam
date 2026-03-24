@@ -1,0 +1,68 @@
+<div class="menu">
+  <h1>Game Freak Inc.</h1>
+  <h3>Company Mission:</h3>
+  <p>To create a game that will send you to the moon.</p>
+    <h3>Company Vission:</h3>
+  <p>To </p>
+  <h2>Department of Finance and Accounting</h2>
+    <h4>Department Mission:</h4>
+  <p>To manage money</p>
+    <h4>Department Vission:</h4>
+  <p>To </p>
+    <div class="pokemon-grid">
+    @for (employ of emplooyes.finance(); track employ.name) {
+      <div class="pokemon-card">
+        <h3>{{ employ.name }}</h3>
+        <p><strong>Position:</strong> {{ employ.position }}</p>
+        <p>{{ employ.description }}</p>
+      </div>
+    }
+    </div>
+    <div class="space"></div>
+    <div></div>
+    <h2>Software Department</h2>
+        <h4>Department Mission:</h4>
+  <p>To make life easier</p>
+    <h4>Department Vission:</h4>
+  <p>To </p>
+    <div class="pokemon-grid">
+    @for (employ of emplooyes.development(); track employ.name) {
+      <div class="pokemon-card">
+        <h3>{{ employ.name }}</h3>
+        <p><strong>Position:</strong> {{ employ.position }}</p>
+        <p>{{ employ.description }}</p>
+      </div>
+    }
+    </div>
+
+    <div class="space"></div>
+    <h2>Customer Relations(CRM)</h2>
+        <h4>Department Mission:</h4>
+  <p>To </p>
+    <h4>Department Vission:</h4>
+  <p>To be a call center agent</p>
+    <div class="pokemon-grid">
+    @for (employ of emplooyes.relations(); track employ.name) {
+      <div class="pokemon-card">
+        <h3>{{ employ.name }}</h3>
+        <p><strong>Position:</strong> {{ employ.position }}</p>
+        <p>{{ employ.description }}</p>
+      </div>
+    }
+    </div>
+    <div class="space"></div>
+    <h2>Human Resources and Management</h2>
+        <h4>Department Mission:</h4>
+  <p>To attract potential employees</p>
+    <h4>Department Vission:</h4>
+  <p>Paperworks</p>
+    <div class="pokemon-grid">
+    @for (employ of emplooyes.resource(); track employ.name) {
+      <div class="pokemon-card">
+        <h3>{{ employ.name }}</h3>
+        <p><strong>Position:</strong> {{ employ.position }}</p>
+        <p>{{ employ.description }}</p>
+      </div>
+    }
+    </div>
+</div>

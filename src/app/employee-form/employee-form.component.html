@@ -1,0 +1,18 @@
+<div class="menu">
+<h2>Employee Time-In</h2>
+<form  [formGroup] = "employeeForm" (ngSubmit) = "onSubmit()" >
+    <input formControlName = "name" placeholder="Name">
+    <input formControlName = "time" placeholder="Type">
+    <button type="submit"[disabled]="!employeeForm.valid">Save to Database</button>
+</form>
+@if(employeeService.employeeList().length > 0) {
+  <h2>Attendance</h2>
+}
+@for(e of employeeService.employeeList(); track e._id){
+    <div class="card">
+        <h3>{{e.name}} (time-in: {{ e.time }})</h3>
+    </div>
+}@empty{
+    <h3>No Employee recorded.</h3>
+}
+</div>
